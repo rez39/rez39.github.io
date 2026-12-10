@@ -31,4 +31,4 @@ I'm a PhD student in Computer Science at the [National University of Singapore](
   <span class="research-tag">VLSI</span>
 </div>
 
-Before NUS, I completed a Dual Degree in Electronics and Communication Engineering at IIIT Hyderabad. See my Career Timeline below for internships and prior roles, including Nokia Bell Labs, Google Cloud, and Texas Instruments.
+Before NUS, I completed a Dual Degree in Electronics and Communication Engineering at IIIT Hyderabad. See my [CV](/cv/) for internships and prior roles, including Nokia Bell Labs, Google Cloud, and Texas Instruments.
