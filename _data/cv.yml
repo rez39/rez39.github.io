@@ -36,8 +36,8 @@ cv:
       - company: Google Cloud
         position: Silicon Engineering Intern, Physical Design Team
         start_date: 2026-05
-        end_date: 2026-09
-        summary: Working on enabling VLSI-native foundational models for faster subchip closure.
+        end_date: 2026-08
+        summary: Worked on enabling VLSI-native foundational models for faster subchip closure.
 
       - company: Nokia Bell Labs
         position: Research Intern, Pervasive Systems Group
