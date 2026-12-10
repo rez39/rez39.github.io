@@ -23,3 +23,5 @@ AudioCast rethinks radio transmitter design to solve two problems at once: spect
 </div>
 
 The transmissions are decodable by ordinary commodity FM receivers already deployed everywhere — cars, phones, home radios — reaching up to 130 m line-of-sight. Full details, evaluation, and applications (including low-power voice and gesture communication) are in the paper below {% cite reddy2025audiocast %}.
+
+AudioCast received the [IMWUT Distinguished Paper Award](https://www.comp.nus.edu.sg/bytes/imwut-distinguished-paper-award/), one of eight papers honoured in 2026, presented at UbiComp '26 in Shanghai.

@@ -70,6 +70,11 @@ cv:
         summary: Smart wearable device generating variable, complex weak magnetic fields for neuro-stimulation and neuro-feedback.
 
     Awards:
+      - title: IMWUT Distinguished Paper Award
+        date: 2026
+        awarder: ACM IMWUT
+        summary: For AudioCast; one of eight papers honoured, presented at UbiComp 2026.
+
       - title: NUS Research Achievement Award
         date: 2025
         awarder: National University of Singapore
